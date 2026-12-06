@@ -226,3 +226,7 @@ __marimo__/
 
 # Local conda environment
 env/
+
+# Data (keep directory only)
+data/*
+!data/.gitkeep
